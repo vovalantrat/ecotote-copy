@@ -1,10 +1,10 @@
 .header {
-    background-color: #75d281;
-    
+    background-color: #75d281; 
 }
 
 .header>.container {
-    padding: 14px 16px;
+    height: 64px;
+    padding: 0 16px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -47,14 +47,16 @@
 
 @media only screen and (min-width: 768px) {
     .header>.container {
-        padding: 14px 32px;
+        
+        padding: 0 32px;
 
     }
 }
 
 @media only screen and (min-width: 1440px) {
     .header>.container {
-        padding: 14px 64px;
+        height: 72px;
+        padding: 0 64px;
 
         font-weight: 400;
         font-size: 16px;
